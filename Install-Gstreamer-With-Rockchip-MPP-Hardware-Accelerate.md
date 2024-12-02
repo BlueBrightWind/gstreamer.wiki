@@ -1,6 +1,6 @@
 # Install Build Dependencies
 ``` BASH
-apt install git meson ninja-build build-essential cmake pkg-config openssl flex bison
+apt install git meson ninja-build build-essential cmake pkg-config openssl flex bison libudev-dev
 ```
 # Install Rockchip MPP
 ``` BASH
